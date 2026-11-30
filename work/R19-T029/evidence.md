@@ -1,7 +1,7 @@
 # R19-T029 verification evidence
 
 - Date: 2026-11-30
-- Node: v26.13.1; npm: 11.20.0; Playwright 1.56.1; Vite 8.4.0.
+- Node: v26.13.1; npm: 11.20.0; Playwright 1.65.1; Vite 8.4.0.
 - `npm ci`: passed; 25 packages audited, 0 vulnerabilities.
 - Vite smoke check: `index.html` HTTP 200 and `/main.jsx` JSX transform HTTP 200; `node --check` for the runner and Vite config; `git diff --check` passed.
 - Inputs exercised by the browser check: local 200 fixture at sizes 1, 10, and 25; rejected request; first failed request followed by retry success.
