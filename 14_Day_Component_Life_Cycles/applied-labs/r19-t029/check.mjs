@@ -33,6 +33,7 @@ try {
   await page.getByRole('button', { name: 'Load data' }).click()
   await page.getByRole('alert').waitFor()
   assert.equal(await page.getByRole('list').count(), 0, 'rejected request shows no stale results')
+  await page.getByLabel('Input size').selectOption('1')
   await page.getByLabel('Fixture').selectOption('retry')
   await page.getByRole('button', { name: 'Load data' }).click()
   await page.getByRole('alert').waitFor()
