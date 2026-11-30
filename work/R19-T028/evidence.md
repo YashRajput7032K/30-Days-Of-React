@@ -6,7 +6,7 @@
 - npm: `11.20.0`
 - Vite: `7.3.8`
 - React / React DOM: `18.3.1`
-- Playwright: `1.56.1`
+- Playwright: `1.65.1` (resolved by the committed lockfile)
 - Check command: `node 11_Day_Events/applied-labs/r19-t028/check.mjs`
 
 ## Expected and actual

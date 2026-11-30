@@ -7,7 +7,7 @@ This added activity practices React's controlled inputs and `onChange`/`onSubmit
 From this directory:
 
 ```sh
-npm install
+npm ci
 npx playwright install chromium
 npm run dev
 ```
